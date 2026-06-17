@@ -89,7 +89,7 @@ All three nodes returned the same value. Replication latency: **under 3 seconds*
 ┌─────────────────────────────────────────┐
 │             Zenith Grid OS              │
 │                                         │
-│   Node 1  ◄────►  Node 2  ◄────►  Node 3  │
+│  Node 1  ◄────►  Node 2  ◄────►  Node 3 |
 │  (Leader)       (Follower)    (Follower)│
 │                                         │
 │         Raft · Gossip · mTLS            │
